@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berik Webpage</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+
+
+<body>
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeBtn">&times;</span>
+            <h2>Contact Me</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Berik</h1>
+            <p class="subtitle">Web Developer & Designer</p>
+        </header>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <main>
+            <section id="about">
+                <h2>About Me</h2>
+                <p>I'm a passionate web developer with expertise in HTML, CSS, JavaScript, React, Node.js, and modern web development frameworks. I create beautiful, functional, and user-friendly digital experiences.</p>
+            </section>
+
+            <section id="projects">
+                <h2>My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Portfolio Website</h3>
+                        <p>Responsive portfolio built with React and modern CSS.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>E-commerce Platform</h3>
+                        <p>Full-stack application using Node.js, Express, and MongoDB.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Mobile App</h3>
+                        <p>Cross-platform application built with Flutter for iOS and Android.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Get In Touch</h2>
+                <p>Feel free to reach out for collaborations or inquiries</p>
+                <button class="btn" id="contactBtn">Contact Me</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Berik. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="web.js"></script>
+
+
+
+
+
+</body>
+
+
+</html>
